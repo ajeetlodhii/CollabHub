@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Rocket, X } from "lucide-react";
+import { X, PlusCircle } from 'lucide-react';
 import { motion } from "framer-motion";
 import { useData } from "../contexts/DataContext";
 import { useAuth } from "../contexts/AuthContext";
